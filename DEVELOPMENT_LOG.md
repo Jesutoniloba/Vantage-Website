@@ -67,6 +67,10 @@ Git:
 - Initialized the repository at the workspace root.
 - Committed the F01 scaffold as `dc30df9` (`chore: scaffold project foundation and tooling`).
 
+Manual check completed:
+
+- Compiled `lib/utils/money.ts` with the locally available TypeScript compiler and ran assertions for formatting and parsing. All checks passed.
+
 Not yet run:
 
 - `npm run lint`
