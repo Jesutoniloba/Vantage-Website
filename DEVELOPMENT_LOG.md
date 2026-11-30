@@ -62,6 +62,11 @@ Blocked by:
 - The existing `node_modules/` remains incomplete.
 - Docker Desktop is not installed, so local Supabase (`supabase start`) and database integration tests cannot run yet.
 
+Git:
+
+- Initialized the repository at the workspace root.
+- Committed the F01 scaffold as `dc30df9` (`chore: scaffold project foundation and tooling`).
+
 Not yet run:
 
 - `npm run lint`
@@ -69,7 +74,6 @@ Not yet run:
 - `npm test`
 - `npm run build`
 - `npm run test:e2e`
-- Git initialization and initial commit
 
 ### Next steps
 
@@ -77,6 +81,5 @@ Not yet run:
 2. Generate and commit `package-lock.json`.
 3. Run lint, typecheck, unit tests, build, and the Playwright smoke test.
 4. Fix any scaffolding issues.
-5. Initialize Git at the repository root and commit F01.
-6. Mark F01 done in `FEATURES.md` only after verification passes.
-7. Decide whether to install Docker Desktop or use a hosted Supabase development project before F03.
+5. Mark F01 done in `FEATURES.md` only after verification passes.
+6. Decide whether to install Docker Desktop or use a hosted Supabase development project before F03.

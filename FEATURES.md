@@ -8,7 +8,7 @@ Status values: `Not started`, `In progress`, `Blocked`, `Done`.
 
 | ID | Feature | Status | Key acceptance |
 |---|---|---|---|
-| F01 | Project foundation and tooling | In progress — verification blocked | Scripts/configs/tests/docs exist; install and all checks pass; initial commit exists |
+| F01 | Project foundation and tooling | In progress — verification blocked | Scripts/configs/tests/docs and initial commit exist; install and all checks still pending |
 | F02 | Design system and application shell | Not started | Responsive header/footer, UI primitives, accessible states |
 | F03 | Supabase data foundation, RLS, storage | Not started | Migrations reset cleanly; generated types; public/private access correct |
 | F04 | Authentication and customer accounts | Not started | Register, verify, login, logout, reset, profile, session refresh |
